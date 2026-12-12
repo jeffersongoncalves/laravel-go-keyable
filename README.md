@@ -1,5 +1,9 @@
 # Laravel Go Keyable
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-keyable?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-keyable/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-keyable/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-keyable/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-keyable?style=flat-square)](LICENSE.md)
+
 API keys for any model of a [Laravel for Go](https://go.laravel.com) app: hashed keys in an `api_keys` table, shown in plain text only once, and middleware that authenticates a request by its key and records when the key was last used.
 
 Go take on [givebutter/laravel-keyable](https://github.com/givebutter/laravel-keyable). Go has no model classes, so the owner of a key is a `Subject`: its table and its id. The table is the morph type stored in `api_keys.keyable_type`.
